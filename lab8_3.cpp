@@ -2,11 +2,18 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+    if (x == 'A') {
+        return 'Z';
+    }
+    else if (x > 'A' and x <= 'Z') {
+        return x - 1;
+    }
+    else {
+        return '0';
+    }
 }
 
 int main(){
-	//Test Case
 	cout << before('A') << "\n";
 	cout << before('B') << "\n";
 	cout << before('P') << "\n";
@@ -16,4 +23,7 @@ int main(){
 	cout << before('0') << "\n";
 	cout << before('c') << "\n";
 	return 0;
+	
 }
+
+
